@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative bg-[#4D2C1D] text-white mt-14 pt-16 pb-10 rounded-t-[200px]">
+    <footer className="relative bg-[#4D2C1D] text-white mt-14 pt-16 pb-10 rounded-t-[201px]">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-3 gap-20 text-sm text-regular font-kanit text-center">
         <div>
           <h3 className="font-bold text-lg mb-3">บริการ</h3>
